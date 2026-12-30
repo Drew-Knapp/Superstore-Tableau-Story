@@ -13,3 +13,6 @@ This Tableau Story contains 6 dashboards which analyze transaction data for a fi
 
 ## Data Collection Process ⛏️
 The data used for these dashboards was pulled from a public dataset on Kaggle (Click [Here](https://www.kaggle.com/datasets/vivek468/superstore-dataset-final) to go to the dataset). There are 21 columns with just under 10,000 rows in this dataset. This was downloaded as a CSV, and then made a connection through Tableau Desktop.
+
+## Preview of the Story 📸
+[![Preview of the Tableau Story](tableau-story-preview.png)](https://public.tableau.com/shared/BCZNB7NYB?:display_count=n&:origin=viz_share_link)
