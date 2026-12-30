@@ -4,6 +4,9 @@ An interactive Tableau story to analyze and visualize store data for a fictional
 ## 🚀 Live Link
 👉 [Tableau Story Link - Click Me!](https://public.tableau.com/views/SuperstoreStory_17986530525530/SuperstoreStory?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 
+## 📄 Recommendations and Findings Report
+[Read the 10 page analysis and recommendations report](TableauStoryReport.pdf)
+
 ## 🔧 Built With
 - Tableau Desktop/Public
 - Kaggle Dataset
