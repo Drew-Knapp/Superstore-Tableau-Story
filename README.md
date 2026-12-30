@@ -16,3 +16,6 @@ The data used for these dashboards was pulled from a public dataset on Kaggle (C
 
 ## Preview of the Story 📸
 [![Preview of the Tableau Story](tableau-story-preview.png)](https://public.tableau.com/shared/BCZNB7NYB?:display_count=n&:origin=viz_share_link)
+
+
+Copyright © 2026 Drew Knapp. All rights reserved. The Tableau workbook, story, and original project materials may not be copied, modified, or redistributed without permission. The dataset is owned by its respective source and remains subject to that source’s terms.
